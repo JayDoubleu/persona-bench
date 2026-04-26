@@ -18,7 +18,7 @@ persona-bench = "persona_bench.cli:main"
 [dependency-groups]
 dev = [
     "mypy>=1.14",
-    "pytest>=8.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.24",
     "ruff>=0.11",
 ]
